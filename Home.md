@@ -10,4 +10,4 @@ Packages available:
  * mono-opt, mono-basic-opt, mono-xsp-opt, mono-libgdiplus-opt
 * MonoDevelop 5.10 for CentOS6, and CentOS7: https://copr.fedoraproject.org/coprs/tpokorra/mono-opt/
 * Mono 4.2.2 and MonoDevelop 5.10 for Fedora 22, Fedora 23 and Rawhide: https://copr.fedoraproject.org/coprs/tpokorra/mono/
-* Mono 4.2.1 and MonoDevelop 5.10 for Debian7, Debian8, Ubuntu 14.04, OpenSUSE 13.1 and OpenSUSE 13.2: https://software.opensuse.org/download/package?project=home:tpokorra:mono&package=mono-opt
+* Mono 4.2.2 and MonoDevelop 5.10 for Debian7, Debian8, Ubuntu 14.04, OpenSUSE 13.1 and OpenSUSE 13.2: https://software.opensuse.org/download/package?project=home:tpokorra:mono&package=mono-opt
