@@ -5,6 +5,32 @@ For updates, see http://www.pokorra.de/tag/mono/
 
 Packages available:
 
+Fedora
+-
+* see https://apps.fedoraproject.org/packages/mono and http://pkgs.fedoraproject.org/cgit/rpms/mono.git/
+* see https://apps.fedoraproject.org/packages/monodevelop and http://pkgs.fedoraproject.org/cgit/rpms/monodevelop.git/
+
+Fedora Rawhide:
+* Mono
+ * DONE: Mono 4.4.0.182 Cycle 7 Stable: see https://releases.xamarin.com/stable-release-cycle-7/
+* MonoDevelop
+ * DONE: 5.10.0.871 Cylce 6 Final: https://releases.xamarin.com/stable-release-cycle-6-final/
+ * TODO: MonoDevelop 6.0.0.5174 Cycle 7 Stable: see https://releases.xamarin.com/stable-release-cycle-7/
+
+Fedora 24:
+* Mono 4.2
+ * DONE: 4.2.3.4 Cycle 6 - Service Release 2 https://releases.xamarin.com/stable-release-cycle-6-service-release-2/
+ * TODO: 4.2.4.4 Cycle 6 - Service Release 4 https://releases.xamarin.com/stable-release-cycle-6-service-release-4/
+* MonoDevelop
+ * DONE: 5.10.0.871 Cylce 6 Final: https://releases.xamarin.com/stable-release-cycle-6-final/
+ * TODO: 5.10.3.51 from Cycle6SR3 https://releases.xamarin.com/stable-release-cycle-6-service-release-3/
+
+Fedora 23:
+* Mono 4.0.5.1 https://releases.xamarin.com/stable-release-ios-9-1-xcode-7-1-support-el-capitan-fixes/
+* MonoDevelop 5.9.7.9 https://releases.xamarin.com/stable-release-xamarin-ios-support-for-ios-9-xcode-7-final/
+
+
+
 * Mono 4.2.2 for CentOS5, CentOS6, and CentOS7: https://copr.fedoraproject.org/coprs/tpokorra/mono-opt/
 * Mono 4.2.2 for CentOS7 32 bit: https://lbs.solidcharity.com/package/tpokorra/mono/mono-opt#master_centos/7/i686
  * mono-opt, mono-basic-opt, mono-xsp-opt, mono-libgdiplus-opt
