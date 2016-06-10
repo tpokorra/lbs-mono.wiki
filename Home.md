@@ -35,11 +35,11 @@ see https://apps.fedoraproject.org/packages/mono
 
 EPEL7:
 * currently Mono 2.10
-* TODO: upgrade to Mono 4.4???
+* TODO: upgrade to Mono 4.4??? or Mono 4.2, similar to Ubuntu 16.04 LTS???
 
 EPEL6:
 * currently Mono 2.10
-* TODO: upgrade to Mono 4.4??? or retire?
+* TODO: upgrade to Mono 4.2??? or retire?
 
 EPEL5:
 * currently Mono 1.2
