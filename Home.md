@@ -5,7 +5,7 @@ For updates, see http://www.pokorra.de/tag/mono/
 
 Packages available:
 
-Fedora
+Official Fedora packages
 -
 * see https://apps.fedoraproject.org/packages/mono and http://pkgs.fedoraproject.org/cgit/rpms/mono.git/
 * see https://apps.fedoraproject.org/packages/monodevelop and http://pkgs.fedoraproject.org/cgit/rpms/monodevelop.git/
@@ -28,6 +28,23 @@ Fedora 24:
 Fedora 23:
 * Mono 4.0.5.1 https://releases.xamarin.com/stable-release-ios-9-1-xcode-7-1-support-el-capitan-fixes/
 * MonoDevelop 5.9.7.9 https://releases.xamarin.com/stable-release-xamarin-ios-support-for-ios-9-xcode-7-final/
+
+Official Epel packages
+-
+see https://apps.fedoraproject.org/packages/mono
+
+EPEL7:
+* currently Mono 2.10
+* TODO: upgrade to Mono 4.4???
+
+EPEL6:
+* currently Mono 2.10
+* TODO: upgrade to Mono 4.4??? or retire?
+
+EPEL5:
+* currently Mono 1.2
+* TODO: retire
+
 
 copr
 -
