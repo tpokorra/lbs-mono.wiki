@@ -12,17 +12,23 @@ Official Fedora packages
 
 Fedora Rawhide:
 * Mono
- * DONE: Mono 4.4.1.0 Cycle 7 SR 0: see https://releases.xamarin.com/stable-release-cycle-7-service-release-0/
+ * DONE: Mono 4.4.2.11 Cycle 7 SR 1: see https://releases.xamarin.com/stable-release-cycle-7-service-release-1/
 * MonoDevelop
- * DONE: 5.10.0.871 Cylce 6 Final: https://releases.xamarin.com/stable-release-cycle-6-final/
- * TODO: MonoDevelop 6.0.0.5174 Cycle 7 Stable: see https://releases.xamarin.com/stable-release-cycle-7/
+ * DONE: 5.10.0.871 Cycle 6 Final: https://releases.xamarin.com/stable-release-cycle-6-final/
+ * TODO: MonoDevelop 6.0.2.73 Cycle 7 SR 1: see https://releases.xamarin.com/stable-release-cycle-7-service-release-1/
+Fedora 25:
+* Mono
+ * DONE: Mono 4.4.2.11 Cycle 7 SR 1: see https://releases.xamarin.com/stable-release-cycle-7-service-release-1/
+* MonoDevelop
+ * DONE: 5.10.0.871 Cycle 6 Final: https://releases.xamarin.com/stable-release-cycle-6-final/
+ * TODO: MonoDevelop 6.0.2.73 Cycle 7 SR 1: see https://releases.xamarin.com/stable-release-cycle-7-service-release-1/
 
 Fedora 24:
 * Mono 4.2
  * DONE: 4.2.3.4 Cycle 6 - Service Release 2 https://releases.xamarin.com/stable-release-cycle-6-service-release-2/
  * In [updates/testing](https://bodhi.fedoraproject.org/updates/FEDORA-2016-960d44c3fb): 4.2.4.4 Cycle 6 - Service Release 4 https://releases.xamarin.com/stable-release-cycle-6-service-release-4/
 * MonoDevelop
- * DONE: 5.10.0.871 Cylce 6 Final: https://releases.xamarin.com/stable-release-cycle-6-final/
+ * DONE: 5.10.0.871 Cycle 6 Final: https://releases.xamarin.com/stable-release-cycle-6-final/
  * TODO: 5.10.3.51 from Cycle6SR3 https://releases.xamarin.com/stable-release-cycle-6-service-release-3/
 
 Fedora 23:
