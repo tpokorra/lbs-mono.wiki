@@ -41,7 +41,7 @@ see https://apps.fedoraproject.org/packages/mono
 
 EPEL7:
 * currently Mono 2.10
-* TODO: upgrade to Mono 4.4??? or Mono 4.2, similar to Ubuntu 16.04 LTS???
+* IN PROGRESS: upgrade to Mono 4.2, see epel-testing
 
 EPEL6:
 * currently Mono 2.10
@@ -54,8 +54,8 @@ EPEL5:
 
 copr
 -
-* Mono 4.4.2.11 and MonoDevelop 5.10 for Fedora 22, Fedora 23, Fedora 24 and Rawhide: https://copr.fedoraproject.org/coprs/tpokorra/mono/
-* Mono 4.4.2.11 for Epel6 and Epel7: https://copr.fedoraproject.org/coprs/tpokorra/mono/
+* Mono 4.6.0.245 and MonoDevelop 5.10 for Fedora 22, Fedora 23, Fedora 24 and Rawhide: https://copr.fedoraproject.org/coprs/tpokorra/mono/
+* Mono 4.6.0.245 for Epel6 and Epel7: https://copr.fedoraproject.org/coprs/tpokorra/mono/
 * Mono 4.2.1 and MonoDevelop 5.10 for Epel7: https://copr.fedoraproject.org/coprs/tpokorra/mono-epel/
 
 mono-opt
