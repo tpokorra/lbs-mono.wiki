@@ -61,7 +61,7 @@ copr
 mono-opt
 -
 * Mono 4.4.2.11 for CentOS5, CentOS6, and CentOS7: https://copr.fedoraproject.org/coprs/tpokorra/mono-opt/
-* Mono 4.4.0.182 for CentOS7 32 bit: https://lbs.solidcharity.com/package/tpokorra/mono/mono-opt#master_centos/7/i686
+* Mono 4.6.0.245 for CentOS7 32 bit: https://lbs.solidcharity.com/package/tpokorra/mono/mono-opt#master_centos/7/i686
  * mono-opt, mono-basic-opt, mono-xsp-opt, mono-libgdiplus-opt
 * MonoDevelop 5.10 for CentOS6, and CentOS7: https://copr.fedoraproject.org/coprs/tpokorra/mono-opt/
-* Mono 4.4.0.182 and MonoDevelop 5.10 for Debian7, Debian8, Ubuntu 14.04, Ubuntu 16.04, OpenSUSE 13.1 and OpenSUSE 13.2: https://software.opensuse.org/download/package?project=home:tpokorra:mono&package=mono-opt
+* Mono 4.6.0.245 and MonoDevelop 5.10 for Debian7, Debian8, Ubuntu 14.04, Ubuntu 16.04, OpenSUSE 13.1 and OpenSUSE 13.2: https://software.opensuse.org/download/package?project=home:tpokorra:mono&package=mono-opt
