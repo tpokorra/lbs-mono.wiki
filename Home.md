@@ -12,7 +12,7 @@ Official Fedora packages
 
 Fedora Rawhide:
 * Mono 4.6
- * DONE: Mono 4.6.1.5 Cycle 8 Stable: see https://releases.xamarin.com/stable-release-cycle-8-service-release-0/
+ * DONE: Mono 4.6.2.7 Cycle 8 SR 1: see https://releases.xamarin.com/stable-release-cycle-8-service-release-1/
 * MonoDevelop
  * DONE: 5.10.0.871 Cycle 6 Final: https://releases.xamarin.com/stable-release-cycle-6-final/
  * TODO: MonoDevelop 6.0.2.73 Cycle 7 SR 1: see https://releases.xamarin.com/stable-release-cycle-7-service-release-1/
@@ -54,8 +54,8 @@ EPEL5:
 
 copr
 -
-* Mono 4.6.1.5 and MonoDevelop 5.10 for Fedora 22, Fedora 23, Fedora 24 and Rawhide: https://copr.fedoraproject.org/coprs/tpokorra/mono/
-* Mono 4.6.1.5 for Epel6 and Epel7: https://copr.fedoraproject.org/coprs/tpokorra/mono/
+* Mono 4.6.2.7 and MonoDevelop 5.10 for Fedora 22, Fedora 23, Fedora 24 and Rawhide: https://copr.fedoraproject.org/coprs/tpokorra/mono/
+* Mono 4.6.2.7 for Epel6 and Epel7: https://copr.fedoraproject.org/coprs/tpokorra/mono/
 * Mono 4.2.1 and MonoDevelop 5.10 for Epel7: https://copr.fedoraproject.org/coprs/tpokorra/mono-epel/
 
 mono-opt
