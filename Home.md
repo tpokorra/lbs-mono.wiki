@@ -40,17 +40,14 @@ Official Epel packages
 see https://apps.fedoraproject.org/packages/mono
 
 EPEL7:
-* currently Mono 2.10
-* IN PROGRESS: upgrade to Mono 4.2, see epel-testing
+* Mono 4.2
 
 EPEL6:
 * currently Mono 2.10
 * TODO: upgrade to Mono 4.2??? or retire?
 
 EPEL5:
-* currently Mono 1.2
-* TODO: retire
-
+* RETIRED. was Mono 1.2
 
 copr
 -
