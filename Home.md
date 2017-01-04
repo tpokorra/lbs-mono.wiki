@@ -51,7 +51,7 @@ EPEL5:
 
 copr
 -
-* Mono 4.6.2.16 and MonoDevelop 5.10 for Fedora 22, Fedora 23, Fedora 24 and Rawhide: https://copr.fedoraproject.org/coprs/tpokorra/mono/
+* Mono 4.6.2.16 and MonoDevelop 5.10 for Fedora 24, Fedora 25, and Rawhide: https://copr.fedoraproject.org/coprs/tpokorra/mono/
 * Mono 4.6.2.16 for Epel6 and Epel7: https://copr.fedoraproject.org/coprs/tpokorra/mono/
 * Mono 4.2.1 and MonoDevelop 5.10 for Epel7: https://copr.fedoraproject.org/coprs/tpokorra/mono-epel/
 
