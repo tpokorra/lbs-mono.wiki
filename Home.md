@@ -31,10 +31,6 @@ Fedora 24:
  * DONE: 5.10.0.871 Cycle 6 Final: https://releases.xamarin.com/stable-release-cycle-6-final/
  * TODO: 5.10.3.51 from Cycle6SR3 https://releases.xamarin.com/stable-release-cycle-6-service-release-3/
 
-Fedora 23:
-* Mono 4.0.5.1 https://releases.xamarin.com/stable-release-ios-9-1-xcode-7-1-support-el-capitan-fixes/
-* MonoDevelop 5.9.7.9 https://releases.xamarin.com/stable-release-xamarin-ios-support-for-ios-9-xcode-7-final/
-
 Official Epel packages
 -
 see https://apps.fedoraproject.org/packages/mono
