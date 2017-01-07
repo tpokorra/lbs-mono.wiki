@@ -40,7 +40,7 @@ EPEL7:
 
 EPEL6:
 * currently Mono 2.10
-* TODO: upgrade to Mono 4.2??? or retire?
+* Mono 4.2 is in Testing
 
 EPEL5:
 * RETIRED. was Mono 1.2
