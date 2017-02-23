@@ -11,8 +11,8 @@ Official Fedora packages
 * see https://apps.fedoraproject.org/packages/monodevelop and http://pkgs.fedoraproject.org/cgit/rpms/monodevelop.git/
 
 Fedora Rawhide:
-* Mono 4.6
- * DONE: Mono 4.6.2.16 Cycle 8 SR 2: see https://releases.xamarin.com/stable-release-cycle-8-service-release-2/
+* Mono 4.8
+ * DONE: Mono 4.8.0.495 Cycle 9 Stable: see https://releases.xamarin.com/stable-release-cycle-9/
 * MonoDevelop
  * DONE: 5.10.0.871 Cycle 6 Final: https://releases.xamarin.com/stable-release-cycle-6-final/
  * TODO: MonoDevelop 6.0.2.73 Cycle 7 SR 1: see https://releases.xamarin.com/stable-release-cycle-7-service-release-1/
