@@ -36,19 +36,18 @@ Official Epel packages
 see https://apps.fedoraproject.org/packages/mono
 
 EPEL7:
-* Mono 4.2
+* Mono 4.2 (4.2.4.4 Cycle 6 - Service Release 4)
 
 EPEL6:
-* currently Mono 2.10
-* Mono 4.2 is in Testing
+* Mono 4.2 (4.2.4.4 Cycle 6 - Service Release 4)
 
 EPEL5:
 * RETIRED. was Mono 1.2
 
 copr
 -
-* Mono 4.8.0.495 and MonoDevelop 5.10 for Fedora 24, Fedora 25, and Rawhide: https://copr.fedoraproject.org/coprs/tpokorra/mono/
-* Mono 4.8.0.495 for Epel6 and Epel7: https://copr.fedoraproject.org/coprs/tpokorra/mono/
+* Mono 4.8.0.520 and MonoDevelop 5.10 for Fedora 24, Fedora 25, and Rawhide: https://copr.fedoraproject.org/coprs/tpokorra/mono/
+* Mono 4.8.0.520 for Epel6 and Epel7: https://copr.fedoraproject.org/coprs/tpokorra/mono/
 * Mono 4.2.1 and MonoDevelop 5.10 for Epel7: https://copr.fedoraproject.org/coprs/tpokorra/mono-epel/
 
 mono-opt
