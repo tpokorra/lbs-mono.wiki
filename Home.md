@@ -12,10 +12,14 @@ Official Fedora packages
 
 Fedora Rawhide:
 * Mono 4.8
- * DONE: Mono 4.8.0.495 Cycle 9 Stable: see https://releases.xamarin.com/stable-release-cycle-9/
+ * DONE: Mono 4.8.0.520 Cycle 9 Service Release: see https://releases.xamarin.com/service-release-cycle-9/
 * MonoDevelop
  * DONE: 5.10.0.871 Cycle 6 Final: https://releases.xamarin.com/stable-release-cycle-6-final/
  * TODO: MonoDevelop 6.0.2.73 Cycle 7 SR 1: see https://releases.xamarin.com/stable-release-cycle-7-service-release-1/
+
+Fedora 26:
+* Mono 4.8
+ * Mono 4.8.0.520 Cycle 9 Service Release: see https://releases.xamarin.com/service-release-cycle-9/
 
 Fedora 25:
 * Mono 4.4
@@ -52,7 +56,6 @@ copr
 
 mono-opt
 -
-* Mono 4.6.2.16 for CentOS5: https://copr.fedoraproject.org/coprs/tpokorra/mono-opt/
 * Mono 4.8.0.495 for CentOS6, and CentOS7: https://copr.fedoraproject.org/coprs/tpokorra/mono-opt/
 * Mono 4.8.0.495 for CentOS7 32 bit: https://lbs.solidcharity.com/package/tpokorra/mono/mono-opt#master_centos/7/i686
  * mono-opt, mono-basic-opt, mono-xsp-opt, mono-libgdiplus-opt
