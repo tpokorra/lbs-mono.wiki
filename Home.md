@@ -45,9 +45,6 @@ EPEL7:
 EPEL6:
 * Mono 4.2 (4.2.4.4 Cycle 6 - Service Release 4)
 
-EPEL5:
-* RETIRED. was Mono 1.2
-
 copr
 -
 * Mono 4.8.0.520 and MonoDevelop 5.10 for Fedora 24, Fedora 25, and Rawhide: https://copr.fedoraproject.org/coprs/tpokorra/mono/
